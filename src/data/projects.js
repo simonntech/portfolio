@@ -1,12 +1,20 @@
 import lotoGenImg from "../../src/assets/lotoGen.jpg";
 import taxasVisaImg from "../../src/assets/taxasVisa.png";
-import jhoKenPowImg from "../../src/assets/jhokenpow.jpg";
 import blogImg from "../../src/assets/blog.jpg";
 import docsVisaImg from "../../src/assets/docsVisa.png";
 import rpgSystemImg from "../../src/assets/rpg-system.jpg";
-import tejotinhaImg from "../../src/assets/tejotinha.png";
+import tejotinhaImg from "../../src/assets/tejotinha.jpg";
+import treinoMonstroImg from "../../src/assets/treinoMonstro.jpg";
 
 const projects = [
+  {
+    name: "Treino Monstro",
+    description: "Aplicativo web para criação de treinos personalizados, com interface amigável e intuitiva. Permite aos usuários criar treinos com diferentes exercícios, definir séries e repetições, além de acompanhar o progresso ao longo do tempo.",
+    imgPath: treinoMonstroImg,
+    link: "https://simonntech.github.io/treinoMonstro/",
+    github: "https://github.com/simonntech/treinoMonstro",
+    tech: "Antigravity e Microsoft Copilot - Tailwind CSS, HTML, JavaScript",
+  },
   {
     name: "Tejotinha - TJSP-2026/2027",
     description:
@@ -40,15 +48,6 @@ const projects = [
     imgPath: lotoGenImg,
     link: "https://simonntech.github.io/lotoGen/",
     github: "https://github.com/simonntech/lotoGen/",
-    tech: "HTML, CSS, JavaScript",
-  },
-  {
-    name: "Jho Ken Pow - Jogo de Pedra, Papel e Tesoura",
-    description:
-      "Jogo de Pedra, Papel e Tesoura com interface web interativa, onde os usuários podem jogar contra o computador, sempre com resultados aleatórios. ",
-    imgPath: jhoKenPowImg,
-    link: "https://simonntech.github.io/jhoKenPow/",
-    github: "https://github.com/simonntech/jhoKenPow/",
     tech: "HTML, CSS, JavaScript",
   },
   {
