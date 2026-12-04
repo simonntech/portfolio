@@ -1,4 +1,4 @@
-import profilePic from "../assets/profile.jpg";
+import profilePic from "../assets/profile.png";
 import reactIcon from "../assets/react.png";
 import nodeIcon from "../assets/node.png";
 import wordpressIcon from "../assets/wordpress.png";
